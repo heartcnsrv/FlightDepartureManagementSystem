@@ -1,0 +1,150 @@
+2:55 AM,YG9050,Yiwu,Mactan-Cebu International Airport,YTO Cargo Airlines,73F,Unknown,Scheduled
+3:00 AM,GI4356,Shenzhen,Nanjing Lukou International Airport,Air Central,73F,Unknown,Scheduled
+3:00 AM,YG9114,Nanning,Incheon International Airport,YTO Cargo Airlines,75F,Unknown,Scheduled
+3:00 AM,Z2603,Bacolod City,Suvarnabhumi Airport,AirAsia,A320,RP-C8941,Estimated dep. 3:00 AM
+3:00 AM,Z2611,Davao City,Chubu Centrair International Airport,AirAsia,A320,RP-C8945,Estimated dep. 3:00 AM
+3:05 AM,HT3830,Nanning,Mactan-Cebu International Airport,Tianjin Air Cargo,73F,Unknown,Scheduled
+3:25 AM,Z2689,Cagayan de Oro,Wenzhou Longwan International Airport,AirAsia,A320,RP-C8948,Estimated dep. 3:25 AM
+3:35 AM,5J649,Tacloban,Narita International Airport,Cebu Pacific,A320,RP-C3264,Scheduled
+3:35 AM,PR1809,Davao City,Incheon International Airport,Philippine Airlines,321,Unknown,Estimated dep. 3:35 AM
+3:40 AM,PR2841,Cebu,Zhengzhou Xinzheng International Airport,Philippine Airlines,321,Unknown,Estimated dep. 3:40 AM
+3:40 AM,YG9026,Changsha,Changsha Huanghua International Airport,YTO Cargo Airlines,73F,Unknown,Scheduled
+3:45 AM,5J279,Denpasar,Shenzhen Bao’an International Airport,Cebu Pacific,A21N,RP-C4124,Scheduled
+3:45 AM,5J563,Cebu,Xiamen Gaoqi International Airport,Cebu Pacific,A320,RP-C3268,Scheduled
+3:50 AM,DG6193,Legazpi,Zhangjiajie Hehua Airport,Cebu Pacific,AT76,RP-C7288,Scheduled
+3:55 AM,Z28783,Cebu,Shenzhen Bao’an International Airport,AirAsia,A320,RP-C8947,Estimated dep. 3:55 AM
+4:00 AM,5J637,Puerto Princesa City,Sunan Shuofang International Airport,Cebu Pacific,A20N,RP-C4159,Scheduled
+4:05 AM,PR2519,Cagayan de Oro,Yiwu Airport,Philippine Airlines,320,Unknown,Estimated dep. 4:05 AM
+4:05 AM,PR1805,Davao City,Xiamen Gaoqi International Airport,Philippine Airlines,321,Unknown,Estimated dep. 4:05 AM
+4:10 AM,Z2306,Iloilo,Yiwu Airport,AirAsia,A320,RP-C8967,Estimated dep. 4:10 AM
+4:10 AM,5J381,Cagayan de Oro,Nanning Wuxu International Airport,Cebu Pacific,321,Unknown,Scheduled
+4:15 AM,PR2139,Iloilo,Incheon International Airport,Philippine Airlines,320,Unknown,Estimated dep. 4:15 AM
+4:15 AM,Z2322,Tacloban,Hangzhou Xiaoshan International Airport,AirAsia,A320,RP-C8976,Estimated dep. 4:15 AM
+4:20 AM,5J447,Iloilo,Fuzhou Changle International Airport,Cebu Pacific,A321,RP-C4111,Scheduled
+4:20 AM,5J785,Butuan,Yiwu Airport,Cebu Pacific,32N,Unknown,Scheduled
+4:25 AM,PR2835,Cebu,Shenzhen Bao’an International Airport,Philippine Airlines,320,Unknown,Estimated dep. 4:25 AM
+4:25 AM,PR2981,Tacloban,Nanning Wuxu International Airport,Philippine Airlines,321,Unknown,Estimated dep. 4:25 AM
+4:30 AM,PR2129,Bacolod City,Bacolod-Silay Airport,Philippine Airlines,320,Unknown,Estimated dep. 4:30 AM
+4:30 AM,5J473,Bacolod City,Francisco Bangoy International Airport,Cebu Pacific,321,Unknown,Scheduled
+4:35 AM,Z2190,Tokyo,Nanning Wuxu International Airport,AirAsia,A320,RP-C8979,Estimated dep. 4:35 AM
+4:35 AM,Z2763,Cebu,Laguindingan Airport,Philippines AirAsia,320,Unknown,Scheduled
+4:40 AM,5J404,Laoag City,Daniel Z. Romualdez Airport,Cebu Pacific,A320,RP-C4104,Scheduled
+4:40 AM,5J997,General Santos,Francisco Bangoy International Airport,Cebu Pacific,A321,RP-C4116,Scheduled
+4:45 AM,5J383,Cagayan de Oro,Mactan-Cebu International Airport,Cebu Pacific,A21N,RP-C4121,Scheduled
+4:45 AM,PR2967,Butuan,Changsha Huanghua International Airport,Philippine Airlines,320,Unknown,Estimated dep. 4:45 AM
+4:50 AM,PR2921,Legazpi,Ngurah Rai International Airport,Philippine Airlines,320,Unknown,Estimated dep. 4:50 AM
+4:50 AM,PR2889,Ozamiz,Mactan-Cebu International Airport,Philippine Airlines,320,Unknown,Estimated dep. 4:50 AM
+4:55 AM,PR2781,Puerto Princesa City,Bicol International Airport,Philippine Airlines,320,Unknown,Estimated dep. 4:55 AM
+4:55 AM,DG6841,Del Carmin,Mactan-Cebu International Airport,Cebu Pacific,AT76,RP-C7284,Scheduled
+5:00 AM,PR2557,Dipolog,Puerto Princesa International Airport,Philippine Airlines,320,Unknown,Estimated dep. 5:00 AM
+5:05 AM,PR2969,Kalibo,Laguindingan Airport,Philippine Airlines,DH8,Unknown,Estimated dep. 5:05 AM
+5:05 AM,PR2203,Roxas City,Francisco Bangoy International Airport,Philippine Airlines,320,Unknown,Estimated dep. 5:05 AM
+5:10 AM,T6112,El Nido,Iloilo International Airport,AirSWIFT,AT7,Unknown,Scheduled
+5:10 AM,5J744,Hanoi,Laguindingan Airport,Cebu Pacific,A21N,RP-C4123,Scheduled
+5:15 AM,5J625,Dumaguete City,Iloilo International Airport,Cebu Pacific,32N,Unknown,Scheduled
+5:20 AM,5J619,Panglao,Daniel Z. Romualdez Airport,Cebu Pacific,A21N,RP-C4120,Scheduled
+5:20 AM,VN649,Ho Chi Minh City,Iloilo International Airport,Vietnam Airlines,321,Unknown,Scheduled
+5:25 AM,5J321,Legazpi,Bancasi Airport,Cebu Pacific,32Q,Unknown,Scheduled
+5:25 AM,5J567,Cebu,Mactan-Cebu International Airport,Cebu Pacific,A320,RP-C4105,Scheduled
+5:30 AM,CX976,Hong Kong,Daniel Z. Romualdez Airport,Cathay Pacific,32Q,Unknown,Estimated dep. 5:30 AM
+5:30 AM,DG6177,Masbate,Bacolod-Silay Airport,Cebgo,AT7,Unknown,Scheduled
+5:35 AM,5J771,Pagadian,Bacolod-Silay Airport,Cebu Pacific,A20N,RP-C4130,Scheduled
+5:35 AM,5J813,Singapore,Narita International Airport,Cebu Pacific,A21N,RP-C4142,Scheduled
+5:40 AM,Z2426,Puerto Princesa City,Mactan-Cebu International Airport,AirAsia,A320,RP-C8967,Estimated dep. 5:40 AM
+5:40 AM,5J272,Hong Kong,Laoag International Airport,Cebu Pacific,A339,RP-C3903,Scheduled
+5:45 AM,PR511,Singapore,General Santos International Airport,Philippine Airlines,321,Unknown,Estimated dep. 5:45 AM
+5:45 AM,BR262,Taipei,Laguindingan Airport,EVA Air,77W,Unknown,Estimated dep. 5:45 AM
+5:45 AM,Z2215,Caticlan,Bancasi Airport,AirAsia,A320,RP-C8946,Estimated dep. 5:45 AM
+5:50 AM,T6124,El Nido,Bicol International Airport,AirSWIFT,AT7,Unknown,Scheduled
+5:50 AM,5J373,Roxas City,Labo Airport,Cebu Pacific,320,Unknown,Scheduled
+5:55 AM,5J961,Davao City,Puerto Princesa International Airport,Cebu Pacific,A21N,RP-C4126,Scheduled
+5:55 AM,PR453,General Santos,Sayak Airport,Philippine Airlines,333,Unknown,Estimated dep. 5:55 AM
+5:55 AM,T6114,El Nido,Dipolog Airport,AirSWIFT,AT7,Unknown,Scheduled
+6:00 AM,5J2901,Tacloban,Kalibo International Airport,Cebu Pacific,A320,RP-C4105,Scheduled
+6:05 AM,PR438,Nagoya,Roxas Airport,Philippine Airlines,321,Unknown,Estimated dep. 6:05 AM
+6:05 AM,PR2811,Davao City,El Nido Airport,Philippine Airlines,321,Unknown,Estimated dep. 6:05 AM
+6:05 AM,Z2759,Cebu,Noi Bai International Airport,AirAsia,A320,RP-C8965,Estimated dep. 6:05 AM
+6:10 AM,5J635,Puerto Princesa City,Sibulan Airport,Cebu Pacific,32N,Unknown,Scheduled
+6:10 AM,PR2961,Busuanga,Bohol-Panglao International Airport,Philippine Airlines,DH8,Unknown,Estimated dep. 6:10 AM
+6:15 AM,5J395,Cagayan de Oro,Tan Son Nhat International Airport,Cebu Pacific,A21N,RP-C4133,Scheduled
+6:15 AM,PR2079,Catarman,Bicol International Airport,Philippine Airlines,DH8,Unknown,Estimated dep. 6:15 AM
+6:15 AM,5J504,Tuguegarao,Mactan-Cebu International Airport,Cebu Pacific,A320,RP-C3267,Scheduled
+6:20 AM,5J561,Cebu,Hong Kong International Airport,Cebu Pacific,32B,Unknown,Scheduled
+6:20 AM,RW107,Caticlan,Moises R. Espinosa Airport,Royalair Philippines,320,Unknown,Scheduled
+6:20 AM,RW410,Nanning,Pagadian Airport,Royalair Philippines,320,Unknown,Scheduled
+6:25 AM,5J5054,Tokyo,Singapore Changi Airport,Cebu Pacific,A339,RP-C3906,Scheduled
+6:25 AM,PR2845,Cebu,Puerto Princesa International Airport,Philippine Airlines,321,Unknown,Estimated dep. 6:25 AM
+6:25 AM,CA180,Beijing,Hong Kong International Airport,Air China,7M8,Unknown,Estimated dep. 6:25 AM
+6:30 AM,DG6031,San Jose,Singapore Changi Airport,Cebu Pacific,AT76,RP-C7288,Scheduled
+6:30 AM,PR525,Kuala Lumpur,Taiwan Taoyuan International Airport,Philippine Airlines,321,Unknown,Estimated dep. 6:30 AM
+6:30 AM,2R853,Cebu,Godofredo P. Ramos Airport,Sunlight Air,AT7,Unknown,Scheduled
+6:35 AM,PR2932,Basco,El Nido Airport,Philippine Airlines,DH8,Unknown,Canceled
+6:35 AM,Z2320,Tacloban,Roxas Airport,AirAsia,A320,RP-C8189,Estimated dep. 6:35 AM
+6:40 AM,3K763,Osaka,Francisco Bangoy International Airport,Jetstar Asia,320,Unknown,Estimated dep. 6:40 AM
+6:45 AM,PR591,Ho Chi Minh City,General Santos International Airport,Philippine Airlines,321,Unknown,Estimated dep. 6:45 AM
+6:45 AM,Z2317,Iloilo,El Nido Airport,AirAsia,A320,RP-C8963,Estimated dep. 6:45 AM
+6:45 AM,5J851,Zamboanga,Daniel Z. Romualdez Airport,Cebu Pacific,A321,RP-C4112,Scheduled
+6:50 AM,5J5038,Nagoya,Chubu Centrair International Airport,Cebu Pacific,A21N,RP-C4118,Scheduled
+6:50 AM,MH805,Kuala Lumpur,Francisco Bangoy International Airport,Malaysia Airlines,73H,Unknown,Estimated dep. 6:50 AM
+6:55 AM,MU7312,Shanghai,Mactan-Cebu International Airport,China Eastern Airlines,320,Unknown,Scheduled
+6:55 AM,TR397,Singapore,Puerto Princesa International Airport,Scoot,32Q,Unknown,Scheduled
+7:00 AM,LD457,Cebu,Francisco B. Reyes Airport,Air Hong Kong,33Y,Unknown,Scheduled
+7:00 AM,5J312,Taipei,Laguindingan Airport,Cebu Pacific,A21N,RP-C4140,Canceled
+7:05 AM,5J325,Legazpi,Catarman National Airport,Cebu Pacific,32N,Unknown,Scheduled
+7:05 AM,Z2350,Panglao,Tuguegarao Airport,AirAsia,A320,RP-C8945,Scheduled
+7:10 AM,5J891,Caticlan,Mactan-Cebu International Airport,Cebu Pacific,A20N,RP-C4110,Scheduled
+7:10 AM,PR2993,Zamboanga,Godofredo P. Ramos Airport,Philippine Airlines,320,Unknown,Estimated dep. 7:10 AM
+7:15 AM,Z2884,Seoul,Nanning Wuxu International Airport,AirAsia,A320,RP-C8949,Scheduled
+7:15 AM,5J110,Hong Kong,Narita International Airport,Cebu Pacific,A339,RP-C3908,Scheduled
+7:20 AM,5J929,Bangkok,Mactan-Cebu International Airport,Cebu Pacific (25th Anniversary Sticker),A339,RP-C3900,Scheduled
+7:25 AM,5J551,Cebu,Beijing Capital International Airport,Cebu Pacific,320,Unknown,Scheduled
+7:25 AM,Z2219,Caticlan,San Jose Airport,AirAsia,A320,RP-C8941,Scheduled
+7:30 AM,PR428,Tokyo,Kuala Lumpur International Airport,Philippine Airlines,321,Unknown,Estimated dep. 7:30 AM
+7:35 AM,PR2039,Caticlan,Mactan-Cebu International Airport,Philippine Airlines,A320,RP-C8395,Estimated dep. 8:15 AM
+7:35 AM,5J453,Iloilo,Basco Airport,Cebu Pacific,321,Unknown,Scheduled
+7:40 AM,5J919,Caticlan,Daniel Z. Romualdez Airport,Cebu Pacific,32N,Unknown,Scheduled
+7:40 AM,SQ915,Singapore,Kansai International Airport,Singapore Airlines,781,Unknown,Scheduled
+7:45 AM,EK337,Dubai,Tan Son Nhat International Airport,Emirates,77W,Unknown,Estimated dep. 7:45 AM
+7:45 AM,WY844,Muscat,Iloilo International Airport,Oman Air,789,Unknown,Scheduled
+7:45 AM,Z2124,Taipei,Zamboanga International Airport,AirAsia,A320,RP-C8979,Scheduled
+7:50 AM,DG6055,Busuanga,Chubu Centrair International Airport,Cebu Pacific,AT76,RP-C7295,Scheduled
+7:50 AM,5J703,Dipolog,Kuala Lumpur International Airport,Cebu Pacific,A320,RP-C4108,Scheduled
+7:55 AM,PR300,Hong Kong,Shanghai Pudong International Airport,Philippine Airlines,321,Unknown,Scheduled
+8:00 AM,5J623,Dumaguete City,Singapore Changi Airport,Cebu Pacific,A320,RP-C3264,Scheduled
+8:00 AM,CX912,Hong Kong,Mactan-Cebu International Airport,Cathay Pacific,333,Unknown,Scheduled
+8:05 AM,PR2014,Tuguegarao,Taiwan Taoyuan International Airport,Philippine Airlines,320,Unknown,Estimated dep. 8:30 AM
+8:05 AM,DG6113,Naga,Bicol International Airport,Cebu Pacific,AT76,RP-C7288,Scheduled
+8:10 AM,PR422,Tokyo,Bohol-Panglao International Airport,Philippine Airlines,321,Unknown,Scheduled
+8:10 AM,Z2188,Osaka,Godofredo P. Ramos Airport,AirAsia,A320,RP-C8976,Scheduled
+8:15 AM,5J821,Virac,Zamboanga International Airport,Cebu Pacific,320,Unknown,Scheduled
+8:25 AM,CZ3078,Guangzhou,Incheon International Airport,China Southern Airlines,320,Unknown,Scheduled
+8:30 AM,PR2545,Dumaguete City,Hong Kong International Airport,Philippine Airlines,320,Unknown,Estimated dep. 8:30 AM
+8:30 AM,PR2849,Cebu,Suvarnabhumi Airport,Philippine Airlines,321,Unknown,Estimated dep. 8:30 AM
+8:35 AM,PR2141,Iloilo,Mactan-Cebu International Airport,Philippine Airlines,320,Unknown,Estimated dep. 8:55 AM
+8:35 AM,Z2781,Cebu,Godofredo P. Ramos Airport,AirAsia,A320,RP-C8948,Scheduled
+8:40 AM,5J899,Caticlan,Narita International Airport,Cebu Pacific,A20N,RP-C4159,Scheduled
+8:40 AM,UA190,San Francisco,Godofredo P. Ramos Airport,United Airlines,B77W,N2747U,Estimated dep. 9:01 AM
+8:45 AM,PR2959,Cotabato,Iloilo International Airport,Philippine Airlines,320,Unknown,Estimated dep. 8:45 AM
+8:45 AM,PR2521,Cagayan de Oro,Laguindingan Airport,Philippine Airlines,320,Unknown,Estimated dep. 8:45 AM
+8:50 AM,PR2813,Davao City,Francisco Bangoy International Airport,Philippine Airlines,321,Unknown,Estimated dep. 8:50 AM
+8:55 AM,PR2131,Bacolod City,Bacolod–Silay Airport,Philippine Airlines,320,Unknown,Estimated dep. 8:55 AM
+8:55 AM,Z2213,Caticlan,Godofredo P. Ramos Airport,AirAsia,A320, RP-C8947,Scheduled
+9:00 AM,5J585,Cebu,Mactan-Cebu International Airport,Cebu Pacific,A320,RP-C3264,Scheduled
+9:00 AM,5J963,Davao City,Francisco Bangoy International Airport,Cebu Pacific,321,Unknown,Scheduled
+9:05 AM,Z2285,Bangkok,Don Mueang International Airport,Philippines AirAsia,320,Unknown,Scheduled
+9:10 AM,NH820,Tokyo,Narita International Airport,All Nippon Airways,789,Unknown,Estimated dep. 9:10 AM
+9:15 AM,5J793,Butuan,Bancasi Airport,Cebu Pacific,32N,Unknown,Scheduled
+9:15 AM,PR412,Osaka,Kansai International Airport,Philippine Airlines,321,Unknown,Estimated dep. 9:15 AM
+9:20 AM,5J991,General Santos,General Santos International Airport,Cebu Pacific,A321,RP-C4114,Scheduled
+9:20 AM,5J485,Bacolod City,Bacolod–Silay Airport,Cebu Pacific,A321,RP-C4111,Scheduled
+9:25 AM,PR2773,Panglao,Bohol-Panglao International Airport,Philippine Airlines,320,Unknown,Estimated dep. 9:25 AM
+9:30 AM,Z2711,Kalibo,Kalibo International Airport,AirAsia,A320,RP-C8967,Scheduled
+9:30 AM,5J196,Cauayan,Cauayan Airport,Cebu Pacific,320,Unknown,Scheduled
+9:35 AM,PR507,Singapore,Singapore Changi Airport,Philippine Airlines,321,Unknown,Estimated dep. 9:35 AM
+9:35 AM,5J457,Iloilo,Iloilo International Airport,Cebu Pacific,321,Unknown,Scheduled
+9:40 AM,PR730,Bangkok,Suvarnabhumi Airport,Philippine Airlines,333,Unknown,Estimated dep. 9:40 AM
+9:40 AM,Z2217,Caticlan,Godofredo P. Ramos Airport,AirAsia,A320,RP-C8986,Scheduled
+9:45 AM,PR2971,Del Carmin,Sayak Airport,Philippine Airlines,DH8,Unknown,Estimated dep. 9:45 AM
+9:50 AM,DG6043,Busuanga,Francisco B. Reyes Airport,Cebgo,AT7,Unknown,Scheduled
+9:55 AM,PR318,Hong Kong,Hong Kong International Airport,Philippine Airlines,321,Unknown,Scheduled
+10:00 AM,CI712,Kaohsiung,Kaohsiung International Airport,China Airlines,B738,B-18660,Estimated dep. 10:00 AM
